@@ -4,7 +4,10 @@ Projeto desenvolvido durante meus estudos de programação na **DevClub**, com o
 
 A proposta foi criar uma página fictícia de divulgação dos serviços de encanamento dos irmãos Mario e Luigi, inspirada no universo de Super Mario Bros.
 
-
+<img 
+  src="https://github.com/helberthlucius/Projeto-Mario-Responsivo/blob/master/assets/CellPhone%20(1).jpg_Recorte.png?raw=true" 
+  alt="imagem do site do mario responsivo no celular" 
+  widht="30px" /> <img src=""
 
 ## 🚀 Tecnologias utilizadas
 
