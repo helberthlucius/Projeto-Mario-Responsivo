@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Serviços - Encanadores Mario & Luigi</title>
+</head>
+
+<body>
+    <!-- Cabeçalho idêntico para manter navegação -->
+    <div class="cabecalho">
+        <img src="./assets/logo-cabecalho.png" alt="logo-cabecalho-mario" />
+        <a href="index.html">Home</a>
+        <a href="#" class="link-contato">Fale Conosco</a>
+        <a href="servicos.html" class="link-ativo">Serviços</a>
+    </div>
+
+    <main class="secao-servicos">
+        <h1 class="titulo-servicos">Nossos Serviços Especializados</h1>
+
+        <div class="container-cards">
+            <!-- Card 1 -->
+            <div class="card card-verde">
+                <span class="icone-card">🚽</span>
+                <h3>Desentupimento Geral</h3>
+                <p>Canos bloqueados por Piranha Plants ou detritos misteriosos? Deixamos o fluxo correndo livremente com
+                    rapidez!</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card card-amarelo">
+                <span class="icone-card">🔧</span>
+                <h3>Reparo de Vazamentos</h3>
+                <p>Torneiras pingando ou canos estourados no castelo? Trocamos peças e acabamos com qualquer
+                    desperdício.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card card-azul">
+                <span class="icone-card">⭐</span>
+                <h3>Instalações Completas</h3>
+                <p>Sistemas de tubulação novos em folha com a garantia de qualidade Mario & Luigi. Durabilidade
+                    lendária!</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mantemos o mesmo vídeo de fundo do index -->
+    <div>
+        <video src="./assets/video.mp4" autoplay muted loop class="caixa-video"></video>
+        <div class="mascara-video"></div>
+    </div>
+
+    <!-- MÁSCARA ESCURA -->
+    <div class="mascara-formulario"></div>
+
+    <!-- FORMULÁRIO DO MARIO -->
+    <form class="formulario" action="https://formcarry.com/s/IZegr0zcvrl" method="POST" enctype="multipart/form-data">
+        <h2>Fale com os Irmãos Mario!</h2>
+        <input type="text" name="nome" placeholder="Seu Nome" class="input-verde" required />
+        <input type="email" name="email" placeholder="Seu Email" class="input-amarelo" required />
+        <textarea name="mensagem" placeholder="Sua Mensagem" rows="4" class="textarea-azul" required></textarea>
+        <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+
+     <!-- Chame o arquivo script.js logo antes de fechar o body -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

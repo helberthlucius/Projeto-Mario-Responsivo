@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <title>Projeto Mario</title>
+</head>
+
+<body>
+    <div class="cabecalho">
+        <img src="./assets/logo-cabecalho.png" alt="logo-cabecalho-mario" />
+        <a href="index.html">Home</a>
+        <a href="#" class="link-contato">Fale Conosco</a>
+        <a href="servicos.html">Serviços</a>
+    </div>
+
+    <div class="container">
+        <div class="inf-texto-botao">
+            <img src="./assets/logo.png" alt="Logo-Super-Mario-Bros" class="logo">
+
+            <p>🔧 Encanadores Mário e Luigi - Resolvendo Seus Problemas Hidráulicos Com Estilo! 🔧</p>
+            <p>Você ja se encontrou em uma situação de emergência com encanamento? Vazamentos inesperados, canos
+                entupidos ou torneiras que não param de pingar? Não se procupem que estamos aqui para salvar seu dia!
+                Apresentamos a vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi!</p>
+
+            <button>Entre em Contato</button>
+
+        </div>
+
+        <div>
+            <img src="./assets/mario-luigi.png" alt="Imagem-Mario-e-Luigi" class="mario-luigi">
+        </div>
+    </div>
+
+    <div>
+        <video src="./assets/video.mp4" autoplay muted loop alt="Vídeo-Mario-e-Luigi" class="caixa-video"></video>
+        <div class="mascara-video"></div>
+    </div>
+
+    <div class="caixa-link-whatsapp">
+        <a href="https://wa.me/5517988172112?text=Ol%C3%A1!!%20Gostei%20do%20Site%20e%20quero%20um%20para%20minha%20empresa." target="_blank" rel="noopener noreferrer" class="link-whatsapp">
+            <img src="./assets/whatsapp.png" alt="logo-whatsapp"/>
+        </a>
+    </div>
+
+    <!-- Fundo escuro atrás do pop-up (opcional, para dar destaque) -->
+<div class="mascara-formulario"></div>
+
+<!-- O Formulário Pop-up -->
+<form class="formulario" action="https://formcarry.com/s/IZegr0zcvrl" method="POST" enctype="multipart/form-data">
+    <h2>Fale com os Irmãos Mario!</h2>
+    
+    <input placeholder="Seu Nome" class="input-verde" type="text" name="nome" required />
+    <input placeholder="Seu Email" class="input-amarelo" type="email" name="email" required />
+    <textarea placeholder="Sua Mensagem" rows="4" class="textarea-azul" name="mensagem" required ></textarea>
+    
+    <button type="submit" class="btn-enviar">Enviar</button>
+</form>
+
+</body>
+        
+<script src="script.js"></script>
+
+</html>
