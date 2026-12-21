@@ -7,7 +7,7 @@ A proposta foi criar uma página fictícia de divulgação dos serviços de enca
 <img 
   src="https://github.com/helberthlucius/Projeto-Mario-Responsivo/blob/master/assets/CellPhone%20(1).jpg_Recorte.png?raw=true" 
   alt="imagem do site do mario responsivo no celular" 
-  widht="30px" /> <img src=""
+  width="200px" /> <img src="https://github.com/helberthlucius/Projeto-Mario-Responsivo/blob/master/assets/desktop%20(1).jpg_Recorte.png?raw=true" alt="imagem site mario no desktop" width="520px" />
 
 ## 🚀 Tecnologias utilizadas
 
